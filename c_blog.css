@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d5d5d5;
+}
+
+/* Header Styles */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 25px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    margin-right: 30px;
+}
+
+nav li {
+    margin-right: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.search-register {
+    display: flex;
+    align-items: center;
+}
+
+.search-register input {
+    margin-right: 10px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.search-register button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Main and Sections */
+main {
+    width: 80%;
+    margin: 10px auto;
+    max-width: 800px;
+    background-color: white;
+    padding: 40px;
+    padding-top: 40px;
+    padding-bottom: 80px;
+    box-shadow: 0px 0px 15px #333;
+    animation: slideIn 1s ease-in;
+}
+
+.genre-section {
+    margin-bottom: 20px;
+}
+
+.genre-section h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.genre-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.genre-item {
+    flex: 1 1 calc(50% - 20px); /* Mengatur lebar item genre menjadi 50% - jarak antar item */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    font-size: 18px;
+    margin-bottom: 20px; /* Menambahkan margin bawah untuk memberikan jarak antar baris */
+}
+
+.genre-box {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 320px;
+}
+
+.genre-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+    transition: transform 0.5s ease;
+}
+
+.genre-box:hover img {
+    transform: scale(1.1);
+}
+
+.genre-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    font-weight: bold;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    text-align: center;
+    padding: 15px 0;
+}
+
+footer .credit {
+    font-size: 12px;
+}
+
+footer .credit p {
+    color: #fff;
+}
+
+footer .credit a {
+    color: #fff;
+    font-weight: 700;
+}

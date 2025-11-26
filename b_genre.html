@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FILMKITA - Genre</title>
+    <link rel="stylesheet" href="b_genre.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>FILMKITA.</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="b_genre.html">Genre</a></li>
+                    <li><a href="c_blog.html">Blog</a></li>
+                    <li><a href="d_contact.html">Kontak</a></li>
+                </ul>
+                <div class="search-register">
+                    <input type="text" placeholder="Search">
+                    <button>Search</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- Horror section start -->
+        <section class="movie-section">
+            <h2>Genre: Horror</h2>
+            <div class="movie-carousel">
+                <button class="prev-btn" onclick="scrollCarousel('horror', -1)">❮</button>
+                <div class="movie-grid horror">
+                    <!-- Movie cards here (Horror) -->
+                    <div class="movie-card">
+                        <img src="img/Dosen Gaib.jpeg" alt="Dosen Ghaib">
+                        <div class="movie-info">
+                            <h3>Dosen Ghaib</h3>
+                            <span class="category">1j 38m |⭐9.5/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Horror</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('2NxFa2imUWo')">Trailer</button>
+                    </div>
+                
+                    <div class="movie-card">
+                        <img src="img/Jurnal Risa.jpg" alt="Jurnal Risa">
+                        <div class="movie-info">
+                            <h3>Jurnal Risa</h3>
+                            <span class="category">1j 32m |⭐8.5/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Horror</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('xAThAJWhQyU')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Marni.jpg" alt="Marni">
+                        <div class="movie-info">
+                            <h3>Marni - The Story of Wewe Gombel</h3>
+                            <span class="category">2j |⭐8.7/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Horror, Action</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('zQqFCak0B90')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Rumah Dinas Bapak.jpg" alt="Rumah Dinas Bapak">
+                        <div class="movie-info">
+                            <h3>Rumah Dinas Bapak</h3>
+                            <span class="category">1j 47m |⭐9.1/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Horror</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('L7aWQUvaXlE')">Trailer</button>
+                    </div>
+                    <div class="movie-card">
+                        <img src="img/Sekawan Limo.jpg" alt="Sekawan Limo">
+                        <div class="movie-info">
+                            <h3>Sekawan Limo</h3>
+                            <span class="category">1j 52m |⭐9.7/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Horror, Komedi</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('ONiQqw0bsHo')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Vina.jpg" alt="Vina: Sebelum 7 Hari">
+                        <div class="movie-info">
+                            <h3>Vina: Sebelum 7 Hari</h3>
+                            <span class="category">2j 40m |⭐9.3/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Horror, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('DGcJFwFMj9Q')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Thaghut.jpg" alt="Thaghut">
+                        <div class="movie-info">
+                            <h3>Thaghut</h3>
+                            <span class="category">1j 48m |⭐8.9/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Horror</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('L2CUA4vdhS4')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Malam Pencabut Nyawa.jpeg" alt="Malam Pencabut Nyawa">
+                        <div class="movie-info">
+                            <h3>Malam Pencabut Nyawa</h3>
+                            <span class="category">1j 53m |⭐8.3/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Horror</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('2FQNSg-S7UM')">Trailer</button>
+                    </div>
+                    <!-- More horor movie cards -->
+                </div>
+                <button class="next-btn" onclick="scrollCarousel('horror', 1)">❯</button>
+            </div>
+        </section>
+        <!-- Horror section end -->
+
+        <!-- Drama section start -->
+        <section class="movie-section">
+            <h2>Genre: Drama</h2>
+            <div class="movie-carousel">
+                <button class="prev-btn" onclick="scrollCarousel('drama', -1)">❮</button>
+                <div class="movie-grid drama">
+                    <!-- Movie cards here (Drama) -->
+                    <div class="movie-card">
+                        <img src="img/Si Juki.jpg" alt="Si Juki">
+                        <div class="movie-info">
+                            <h3>Si Juki The Movie</h3>
+                            <span class="category">1j 47m |⭐8.7/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Drama, Animasi</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('fWmB3acKpHE')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Vina.jpg" alt="Vina: Sebelum 7 Hari">
+                        <div class="movie-info">
+                            <h3>Vina: Sebelum 7 Hari</h3>
+                            <span class="category">2j 40m |⭐9.3/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Drama, Horor</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('DGcJFwFMj9Q')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Ancika.jpg" alt="Ancika">
+                        <div class="movie-info">
+                            <h3>Ancika: Dia yang Bersamaku 1995</h3>
+                            <span class="category">1j 40m |⭐7,6/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Drama, Romantis</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('DbOa2bGLNWA')">Trailer</button>
+                    </div>
+                    
+                    <div class="movie-card">
+                        <img src="img/Kupu Kupu.jpg" alt="Kupu Kupu Kertas">
+                        <div class="movie-info">
+                            <h3>Kupu Kupu Kertas</h3>
+                            <span class="category">1j 53m |⭐8.0/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Drama, Romantis</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('NRDFHzOdlcU')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Setengah Hati.jpg" alt="Setengah Hati">
+                        <div class="movie-info">
+                            <h3>Setengah Hati</h3>
+                            <span class="category">1j 49m |⭐8.5/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Drama, Romantis</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('RAQ9eQqGPd4')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/The Architecture of Love.jpg" alt="The Architecture of Love">
+                        <div class="movie-info">
+                            <h3>The Architecture of Love</h3>
+                            <span class="category">1j 40m |⭐8.3/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Drama, Romantis</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('h3sYWMUUsA0')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Boru ni Raja.jpeg" alt="Harta Tahta Boru Ni Raja">
+                        <div class="movie-info">
+                            <h3>Harta Tahta Boru Ni Raja</h3>
+                            <span class="category">1j 29m |⭐8.8/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('Gs3ETzNkDaE')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Mungkin Besok Lusa.jpeg" alt="Mungkin Esok Lusa atau Nanti">
+                        <div class="movie-info">
+                            <h3>Mungkin Esok Lusa atau Nanti</h3>
+                            <span class="category">1j 31m |⭐8.5/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('eG9cXjei1_k')">Trailer</button>
+                    </div>
+                    <!-- More drama movie cards -->
+                </div>
+                <button class="next-btn" onclick="scrollCarousel('drama', 1)">❯</button>
+            </div>
+        </section>
+        <!-- Drama section end -->
+
+        <!-- Romantis section start -->
+        <section class="movie-section">
+            <h2>Genre: Romantis</h2>
+            <div class="movie-carousel">
+                <button class="prev-btn" onclick="scrollCarousel('romantis', -1)">❮</button>
+                <div class="movie-grid romantis">
+                    <!-- Movie cards here (Romantis) -->
+                    <div class="movie-card">
+                        <img src="img/Setengah Hati.jpg" alt="Setengah Hati">
+                        <div class="movie-info">
+                            <h3>Setengah Hati</h3>
+                            <span class="category">1j 49m |⭐8.5/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Romantis, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('RAQ9eQqGPd4')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Kupu Kupu.jpg" alt="Kupu Kupu Kertas">
+                        <div class="movie-info">
+                            <h3>Kupu Kupu Kertas</h3>
+                            <span class="category">1j 53m |⭐8.0/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Romantis, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('NRDFHzOdlcU')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Pasutri Gaje.jpg" alt="Pasutri Gaje">
+                        <div class="movie-info">
+                            <h3>Pasutri Gaje</h3>
+                            <span class="category">1j 49m |⭐7.3/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Romantis, Drama, Komedi</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('tXUTJ8LisFk')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Ancika.jpg" alt="Ancika">
+                        <div class="movie-info">
+                            <h3>Ancika: Dia yang Bersamaku 1995</h3>
+                            <span class="category">1j 40m |⭐7,6/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Romantis, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('DbOa2bGLNWA')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Suami Yang Lain.jpg" alt="Suami Yang Lain">
+                        <div class="movie-info">
+                            <h3>Suami Yang Lain</h3>
+                            <span class="category">1j 52m |⭐7,9/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Romantis, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('oUxJ-9bblPg')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Imperfect Love.jpeg" alt="Imperfect Love">
+                        <div class="movie-info">
+                            <h3>Imperfect Karir, Cinta dan Timbangan</h3>
+                            <span class="category">1j 47m |⭐7,5/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p> Romantis, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('f4Sc26vQHcU')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Romeo Ingkar Janji.jpeg" alt="Romeo Ingkar Janji">
+                        <div class="movie-info">
+                            <h3>Romeo Ingkar Janji</h3>
+                            <span class="category">1j 38m |⭐7,3/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Romantis, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('pvIWe_bqWus')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Dilan.jpeg" alt="Dilan 1983: Wo Ai Ni">
+                        <div class="movie-info">
+                            <h3>Dilan 1983: Wo Ai Ni</h3>
+                            <span class="category">1j 53m |⭐9,2/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Romantis, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('h_-kHZR8e0U')">Trailer</button>
+                    </div>
+                    <!-- More romantis movie cards -->
+                </div>
+                <button class="next-btn" onclick="scrollCarousel('romantis', 1)">❯</button>
+            </div>
+        </section>
+        <!-- Romantis section end-->
+
+        <!-- Komedi section start -->
+        <section class="movie-section">
+            <h2>Genre: Komedi</h2>
+            <div class="movie-carousel">
+                <button class="prev-btn" onclick="scrollCarousel('komedi', -1)">❮</button>
+                <div class="movie-grid komedi">
+                    <!-- Movie cards here (Komedi) -->
+                    <div class="movie-card">
+                        <img src="img/Agak Laen.jpg" alt="Agak Laen">
+                        <div class="movie-info">
+                            <h3>Agak Laen</h3>
+                            <span class="category">1j 59m |⭐8.5/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Komedi, Horor</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('QsLYejn4dvQ')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Bu Tejo.jpg" alt="Bu Tejo">
+                        <div class="movie-info">
+                            <h3>Bu Tejo Sowan Jakarta</h3>
+                            <span class="category">1j 33m |⭐7.0/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Komedi, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('Y7Ep6XX0Ums')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Tulang Belulang Tulang.jpg" alt="Tulang Belulang Tulang">
+                        <div class="movie-info">
+                            <h3>Tulang Belulang Tulang</h3>
+                            <span class="category">1j 37m |⭐8,9/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Komedi</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('ui3Bm21l2Xo')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Keluarga Slamet.jpg" alt="Keluarga Slamet">
+                        <div class="movie-info">
+                            <h3>Keluarga Slamet</h3>
+                            <span class="category">1j 52m |⭐9,2/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Komedi, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('qreVNcSduDs')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Pasutri Gaje.jpg" alt="Pasutri Gaje">
+                        <div class="movie-info">
+                            <h3>Pasutri Gaje</h3>
+                            <span class="category">1j 49m |⭐7.3/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Komedi, Romantis, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('tXUTJ8LisFk')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Sekawan Limo.jpg" alt="Sekawan Limo">
+                        <div class="movie-info">
+                            <h3>Sekawan Limo</h3>
+                            <span class="category">1j 52m |⭐9,7/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Komedi, Horor</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('ONiQqw0bsHo')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Keluar Main 1994.jpg" alt="Keluar Main 1994">
+                        <div class="movie-info">
+                            <h3>Keluar Main 1994</h3>
+                            <span class="category">1j 52m |⭐8,7/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Komedi, Romantis</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('dn2Qt9h7Q-s')">Trailer</button>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="img/Onde Mande!.jpg" alt="Onde Mande!">
+                        <div class="movie-info">
+                            <h3>Onde Mande!</h3>
+                            <span class="category">1j 37m |⭐8,2/10</span>
+                        </div>
+                        <div class="movie-genres">
+                            <p>Komedi, Drama</p>
+                        </div>
+                        <button class="look-btn" onclick="showTrailer('YRPN6luQaSY')">Trailer</button>
+                    </div>
+                </div>
+                <button class="next-btn" onclick="scrollCarousel('komedi', 1)">❯</button>
+            </div>
+        </section>
+
+        <!-- Trailer Modal -->
+        <div id="trailer-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeTrailer()">&times;</span>
+                <iframe id="trailer-iframe" width="560" height="315" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <script src="script.js"></script> 
+    </main>
+
+    <!-- footer start -->
+    <footer>
+        <div class="credit">
+            <p>Created by <a href="">Sylvia Indri Yani - Tugas UAS WEB</a> | &copy; 2024.</p>
+        </div>
+    </footer>
+    <!-- footer end -->
+</body>
+</html>

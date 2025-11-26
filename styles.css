@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d5d5d5;
+}
+
+/* Header Styles */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 25px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+}
+
+nav li {
+    margin-right: 20px;
+    position: relative;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* Dropdown Menu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #333;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #575757;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+/* Main Content */
+main {
+    margin: 15px auto; 
+    max-width: 768px;
+    background-color: white;
+    box-shadow: 0px 0px 15px #333;
+}
+
+.Tahun24 .content,
+.Tahun23 .content,
+.Tahun22 .content {
+    padding: 1.4rem 2rem; 
+    max-width: 60rem;
+}
+
+.Tahun24 .content h2,
+.Tahun23 .content h2,
+.Tahun22 .content h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+.Tahun24 .content ul,
+.Tahun23 .content ul,
+.Tahun22 .content ul {
+    margin-bottom: 8px;
+    padding-left: 1rem;
+}
+
+.Tahun24 .content ul li,
+.Tahun23 .content ul li,
+.Tahun22 .content ul li {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    text-shadow: #333;
+    text-align: justify;
+}
+
+
+.film-list_item {
+    margin-bottom: 20px;
+}
+
+.film-list_item h3 {
+    margin-bottom: 10px;
+    margin-left: 0;
+    text-align: left;
+}
+
+.film-list_item p {
+    margin-bottom: 15px;
+}
+
+
+/* OTHER */
+.yt-embed {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 ratio */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%; 
+    background: #000;
+    margin-bottom: 20px; 
+}
+
+.yt-embed iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0; 
+}
+
+
+/* Footer */
+footer {
+    background-color: #333;
+    text-align: center;
+    padding: 15px 0;
+}
+
+footer .credit {
+    font-size: 12px;
+}
+
+footer .credit p {
+    color: #fff;
+}
+
+footer .credit a {
+    color: #fff;
+    font-weight: 700;
+}
